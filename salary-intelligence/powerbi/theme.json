@@ -1,0 +1,7 @@
+{
+  "name": "Salary Intelligence",
+  "dataColors": ["#247C89", "#58AFA5", "#F2AD62", "#6689C5", "#9875B8"],
+  "background": "#F5F8F9",
+  "foreground": "#123A43",
+  "tableAccent": "#247C89"
+}
